@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.3.2",
-  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=15",
-  "changelog": "移除发图诊断提示。",
+  "versionCode": 16,
+  "versionName": "1.3.3",
+  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=16",
+  "changelog": "取消图片授权申请，选图直接打开相册。",
   "force": false
 }
