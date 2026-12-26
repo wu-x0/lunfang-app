@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.3.1",
-  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=14",
-  "changelog": "选图先弹相册授权；图片转标准 JPEG 上传，修复论坛 415 拒绝。",
+  "versionCode": 15,
+  "versionName": "1.3.2",
+  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=15",
+  "changelog": "移除发图诊断提示。",
   "force": false
 }
