@@ -1,1 +1,1 @@
-{"versionCode": 8, "versionName": "1.2.5", "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=8", "changelog": "底部版本栏随论坛主题变色：底色与论坛背景完全同色无色差，深浅色自动跟随。", "force": false}
+{"versionCode": 9, "versionName": "1.2.6", "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=9", "changelog": "安全加固：证书异常直接拦截、开启安全浏览恶意网址检测。", "force": false}
