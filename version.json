@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.2.8",
-  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=11",
-  "changelog": "修复选照片后页面没反应：照片改以标准地址交给网页上传。",
+  "versionCode": 12,
+  "versionName": "1.2.9",
+  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=12",
+  "changelog": "发图诊断版：选图后显示文件信息与网页报错。",
   "force": false
 }
