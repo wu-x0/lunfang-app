@@ -1,1 +1,1 @@
-{"versionCode": 9, "versionName": "1.2.6", "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=9", "changelog": "安全加固：证书异常直接拦截、开启安全浏览恶意网址检测。", "force": false}
+{"versionCode": 10, "versionName": "1.2.7", "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=10", "changelog": "修复选照片后页面没反应、图片发不出去的问题。", "force": false}
