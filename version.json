@@ -1,7 +1,7 @@
 {
-  "versionCode": 218,
-  "versionName": "3.1.8",
-  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=218",
-  "changelog": "细节补齐：上传图片提前校验格式与大小、版块页锁定/红包筛选与发新帖入口、站内链接应用内打开、编辑回复可插图与@补全、红包/锁帖限额提示与二次确认、发帖字数计数与清空草稿。",
+  "versionCode": 219,
+  "versionName": "3.1.9",
+  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=219",
+  "changelog": "修复点赞请求失败（HTTP 500）：服务端表态接口异常已修复，帖子/回复点赞、收藏、emoji 表态恢复；点赞即时反馈且不跳顶。",
   "force": false
 }
