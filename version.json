@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "2.0.0",
-  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=100",
-  "changelog": "原生版：本地界面，话题/板块/搜索/私信/我的，发帖回帖点赞收藏，私信发图。",
+  "versionCode": 200,
+  "versionName": "3.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=200",
+  "changelog": "复用源码移动版界面：话题/目录/搜索/私信/兑换额度/我的，发帖回帖点赞收藏，私信发图，签到与通知。",
   "force": false
 }
