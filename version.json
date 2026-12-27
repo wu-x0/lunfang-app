@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.3.3",
-  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=16",
-  "changelog": "取消图片授权申请，选图直接打开相册。",
+  "versionCode": 100,
+  "versionName": "2.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=100",
+  "changelog": "原生版：本地界面，话题/板块/搜索/私信/我的，发帖回帖点赞收藏，私信发图。",
   "force": false
 }
