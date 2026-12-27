@@ -1,7 +1,7 @@
 {
-  "versionCode": 217,
-  "versionName": "3.1.7",
-  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=217",
-  "changelog": "翻译修复：长文整块合并翻译、超时放宽到 120 秒并显示等待秒数（服务器已重新构建部署）。含 v3.1.6 条款内页与 v3.1.5 首页刷新。",
+  "versionCode": 218,
+  "versionName": "3.1.8",
+  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=218",
+  "changelog": "细节补齐：上传图片提前校验格式与大小、版块页锁定/红包筛选与发新帖入口、站内链接应用内打开、编辑回复可插图与@补全、红包/锁帖限额提示与二次确认、发帖字数计数与清空草稿。",
   "force": false
 }
