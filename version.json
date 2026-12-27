@@ -1,7 +1,7 @@
 {
-  "versionCode": 200,
-  "versionName": "3.0.0",
-  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=200",
-  "changelog": "复用源码移动版界面：话题/目录/搜索/私信/兑换额度/我的，发帖回帖点赞收藏，私信发图，签到与通知。",
+  "versionCode": 201,
+  "versionName": "3.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=201",
+  "changelog": "修复底部导航竖排与正文 Markdown 标题不渲染；登录页新增 KPCH 授权登录与 GitHub 登录，兑换页可绑定 KPCH。",
   "force": false
 }
