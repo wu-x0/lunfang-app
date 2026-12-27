@@ -1,7 +1,7 @@
 {
-  "versionCode": 201,
-  "versionName": "3.0.1",
-  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=201",
-  "changelog": "修复底部导航竖排与正文 Markdown 标题不渲染；登录页新增 KPCH 授权登录与 GitHub 登录，兑换页可绑定 KPCH。",
+  "versionCode": 210,
+  "versionName": "3.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=210",
+  "changelog": "补齐全部缺失功能：用户主页/关注/动态流、坛币等级、锁帖解锁、红包、翻译、举报、编辑删除、注册找回、邮箱绑定、资料设置、私信撤回、管理后台、中英切换；修复搜索/通知/兑换绑定显示。",
   "force": false
 }
