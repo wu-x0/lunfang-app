@@ -1,7 +1,7 @@
 {
-  "versionCode": 219,
-  "versionName": "3.1.9",
-  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=219",
-  "changelog": "修复点赞请求失败（HTTP 500）：服务端表态接口异常已修复，帖子/回复点赞、收藏、emoji 表态恢复；点赞即时反馈且不跳顶。",
+  "versionCode": 220,
+  "versionName": "3.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=220",
+  "changelog": "更新提示改 App 内弹窗：不再显示 file:// 系统框，按钮为立即更新/稍后，稍后 24 小时内不再提醒；删除、红包、锁帖、解绑、退出登录等确认弹窗一并换成 App 内样式。",
   "force": false
 }
