@@ -1,7 +1,7 @@
 {
-  "versionCode": 222,
-  "versionName": "3.2.2",
-  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=222",
-  "changelog": "未读徽标自动更新：停在帖子页等页面时，新私信和通知的未读数每 30 秒自动刷新到底部导航和通知铃铛，不用切页；切到后台暂停、回前台立即补查。",
+  "versionCode": 223,
+  "versionName": "3.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=223",
+  "changelog": "新功能：社区排行榜（日/周/月榜，热门话题、优质作者、活跃用户，含我的排名）、勋章（主页与我的页展示已获得与进度，排行榜页有勋章图鉴）、话题投票与悬赏（发帖或帖内添加、投票看百分比、采纳最佳答案、列表徽标）、屏蔽用户、话题订阅/免打扰与管理页、阅读进度续读与新回复提示。修复：多处错误提示改为具体中文原因、草稿与最近搜索按账号隔离、页面跳转/刷新与图片上传等已知问题。",
   "force": false
 }
