@@ -1,7 +1,7 @@
 {
-  "versionCode": 221,
-  "versionName": "3.2.1",
-  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=221",
-  "changelog": "修复点赞后页面跳回标题：点赞/收藏/emoji 表态改为原地更新，不再整页重渲染，滚动位置和回复草稿都保留；关注、签到、主题/语言切换等原地操作也不再跳顶。",
+  "versionCode": 222,
+  "versionName": "3.2.2",
+  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=222",
+  "changelog": "未读徽标自动更新：停在帖子页等页面时，新私信和通知的未读数每 30 秒自动刷新到底部导航和通知铃铛，不用切页；切到后台暂停、回前台立即补查。",
   "force": false
 }
