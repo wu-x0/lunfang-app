@@ -1,7 +1,7 @@
 {
-    "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=227",
-    "changelog": "同步源码私信改版：图片独立预览可移除、纯图片可发、超长提示、发送失败重试/丢弃、上传排队、撤回超时与失败区分、标读同步通知未读；管理后台举报/话题/用户分页与总数，版块含软删除主题不可删；阅读进度修复。",
+    "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=228",
+    "changelog": "启动动画换2027丁未羊年暖金主题：羊头线条浮现、金色光晕呼吸、金粉上飘、三羊开泰。",
     "force": false,
-    "versionCode": 227,
-    "versionName": "3.5.0"
+    "versionCode": 228,
+    "versionName": "3.5.1"
 }
