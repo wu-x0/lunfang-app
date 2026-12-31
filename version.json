@@ -1,7 +1,7 @@
 {
-    "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=228",
-    "changelog": "启动动画换2027丁未羊年暖金主题：羊头线条浮现、金色光晕呼吸、金粉上飘、三羊开泰。",
+    "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=229",
+    "changelog": "界面换iOS风格：大标题导航、毛玻璃底栏、圆角卡片、系统蓝、iMessage私信气泡，深浅主题适配；功能保持不变。",
     "force": false,
-    "versionCode": 228,
-    "versionName": "3.5.1"
+    "versionCode": 229,
+    "versionName": "3.6.0"
 }
