@@ -1,7 +1,7 @@
 {
-    "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=229",
-    "changelog": "界面换iOS风格：大标题导航、毛玻璃底栏、圆角卡片、系统蓝、iMessage私信气泡，深浅主题适配；功能保持不变。",
+    "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=230",
+    "changelog": "修复KPCH账号登录授权核销通道，登录恢复正常。",
     "force": false,
-    "versionCode": 229,
-    "versionName": "3.6.0"
+    "versionCode": 230,
+    "versionName": "3.6.1"
 }
