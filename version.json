@@ -1,7 +1,7 @@
 {
-  "versionCode": 224,
-  "versionName": "3.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=224",
-  "changelog": "移动端 UI 更新：底部导航改为悬浮胶囊（圆角、阴影、毛玻璃，脱离底边留白），安全区与状态栏主题色适配，提示与下拉刷新避让导航，输入框字号防自动放大。新增：设置页可注销账号（当前密码+勾选确认，注销后公开内容匿名保留、个人数据清除并退出登录）。",
-  "force": false
+    "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=225",
+    "changelog": "修复「下拉刷新」提示一直显示不消失：v3.4.0 指示器下移后隐藏位移不足，现真正隐藏，只在下拉时出现；手势取消/横滑也不再残留或误触发刷新。",
+    "force": false,
+    "versionCode": 225,
+    "versionName": "3.4.1"
 }
