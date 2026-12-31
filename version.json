@@ -1,7 +1,7 @@
 {
-    "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=225",
-    "changelog": "修复「下拉刷新」提示一直显示不消失：v3.4.0 指示器下移后隐藏位移不足，现真正隐藏，只在下拉时出现；手势取消/横滑也不再残留或误触发刷新。",
+    "apkUrl": "https://raw.githubusercontent.com/wu-x0/lunfang-app/main/lunfang.apk?v=226",
+    "changelog": "修复打开 App 时状态栏色差：启动闪屏期间状态栏与深色闪屏同色，不再出现白色条；进入页面后按浅/深主题同步状态栏颜色与图标深浅。",
     "force": false,
-    "versionCode": 225,
-    "versionName": "3.4.1"
+    "versionCode": 226,
+    "versionName": "3.4.2"
 }
